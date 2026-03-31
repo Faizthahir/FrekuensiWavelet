@@ -1,0 +1,2 @@
+# FrekuensiWavelet
+FrekuensiWavelet
